@@ -1,16 +1,18 @@
-## Hi there 👋
+## Hi there 👋 I'm Rishabh Kaushik!
 
-<!--
-**rishavkaushik70/rishavkaushik70** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Web Developer | MERN Stack Explorer | Problem Solver**
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! I'm a passionate frontend developer based in Bihar, India. I love creating things that live on the internet, from sleek UIs to integrating powerful APIs.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+- 🔭 I’m currently working on **dynamic, real-world web apps using React and Vanilla JavaScript** (Check out my Social Media and Weather apps!).
+- 🌱 I’m currently learning **advanced React concepts (Context API, Hooks) and exploring the full MERN stack.**
+- 👯 I’m looking to collaborate on **exciting open-source frontend projects.**
+- 🤔 I’m looking for help with **mastering Data Structures and scalable application architecture.**
+- 💬 Ask me about **JavaScript fundamentals, DOM Manipulation, React, or UI styling.**
+- 📫 How to reach me: **https://www.linkedin.com/in/rishav-kaushik-9592b52b7/** or **rishavkaushik70@gmail.com**
+- 😄 Pronouns: **He/Him**
+- ⚡ Fun fact: **Half engineer, half artist — I believe code is where logic meets creativity!**
+
+### 🛠️ Languages and Tools:
+--> **React.js | JavaScript (ES6+) | HTML5 | CSS3 | Bootstrap | Git & GitHub | RESTful APIs**
