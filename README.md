@@ -10,7 +10,7 @@ Welcome to my GitHub profile! I'm a passionate frontend developer based in Bihar
 - 👯 I’m looking to collaborate on **exciting open-source frontend projects.**
 - 🤔 I’m looking for help with **mastering Data Structures and scalable application architecture.**
 - 💬 Ask me about **JavaScript fundamentals, DOM Manipulation, React, or UI styling.**
-- 📫 How to reach me: **https://www.linkedin.com/in/rishav-kaushik-9592b52b7/** or **rishavkaushik70@gmail.com**
+- 📫 How to reach me: **https://www.linkedin.com/in/rishabh-kaushik-dev/** or **rishavkaushik70@gmail.com**
 - 😄 Pronouns: **He/Him**
 - ⚡ Fun fact: **Half engineer, half artist — I believe code is where logic meets creativity!**
 
